@@ -1,0 +1,43 @@
+// ===== PENGATURAN =====
+// Isi nomor WhatsApp dengan awalan 62, tanpa spasi atau tanda +. Contoh: '6281234567890'
+// Selama kosong, semua tombol chat menuju Instagram.
+const NOMOR_WA = '';
+const PROFIT = 0.65; // profit bersih dari harga jual
+
+if (NOMOR_WA) {
+  for (const a of document.querySelectorAll('[data-chat]')) {
+    a.href = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(a.dataset.chat)}`;
+    a.textContent = a.dataset.wa;
+  }
+}
+
+// Simulasi balik modal
+const $ = (id) => document.getElementById(id);
+const angka = (n) => Math.round(n).toLocaleString('id-ID');
+const paket = [...document.querySelectorAll('[data-modal]')];
+
+function hitung() {
+  const harga = +$('harga').value, sesi = +$('sesi').value, profit = harga * PROFIT;
+  for (const el of [$('harga'), $('sesi')]) {
+    el.style.setProperty('--p', `${((el.value - el.min) / (el.max - el.min)) * 100}%`);
+  }
+  $('oHarga').textContent = $('jual').textContent = `Rp${angka(harga)}`;
+  $('oSesi').textContent = `${sesi} sesi`;
+  $('profit').textContent = `Rp${angka(profit)}`;
+  $('harian').textContent = `Rp${angka(profit * sesi)}`;
+  const terbesar = Math.max(...paket.map((p) => +p.dataset.modal));
+  for (const p of paket) {
+    const butuh = Math.ceil(p.dataset.modal / profit);
+    p.querySelector('span').textContent = `${angka(butuh)} sesi`;
+    p.querySelector('p').textContent = `${angka(Math.ceil(butuh / sesi))} hari`;
+    p.querySelector('p').style.width = `${(p.dataset.modal / terbesar) * 100}%`;
+  }
+}
+$('harga').addEventListener('input', hitung);
+$('sesi').addEventListener('input', hitung);
+hitung();
+
+// Efek kaca cair: pembiasan hanya didukung browser Chromium
+if (navigator.userAgentData && matchMedia('(min-width: 801px)').matches) {
+  document.documentElement.classList.add('bias');
+}
