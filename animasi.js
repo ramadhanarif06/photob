@@ -33,12 +33,13 @@
     gsap.from(j, { y: 50, autoAlpha: 0, duration: 0.8, ease: 'back.out(1.6)', scrollTrigger: { trigger: j, start: 'top 88%' } });
   }
 
-  // Koran A3 dan foto 4R meluncur masuk, lalu label ukurannya muncul
+  // Koran A3, foto 4R, dan strip meluncur masuk, lalu label ukurannya muncul
   const svg = '.cetak svg';
   gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 78%' }, defaults: { ease: 'back.out(1.3)', duration: 0.9 } })
     .from(`${svg} > g:nth-of-type(1)`, { x: -160, rotation: -22, autoAlpha: 0, transformOrigin: '50% 50%' })
     .from(`${svg} > g:nth-of-type(2)`, { x: 130, rotation: 34, autoAlpha: 0, transformOrigin: '50% 50%' }, 0.2)
-    .from(`${svg} > g:nth-of-type(3) text`, { autoAlpha: 0, y: 10, stagger: 0.08, duration: 0.4, ease: 'power2.out' }, 0.7);
+    .from(`${svg} > g:nth-of-type(3)`, { x: 110, rotation: -40, autoAlpha: 0, transformOrigin: '50% 50%' }, 0.35)
+    .from(`${svg} > g:nth-of-type(4) text`, { autoAlpha: 0, y: 10, stagger: 0.06, duration: 0.4, ease: 'power2.out' }, 0.8);
 
   // Batang simulasi tumbuh dari kiri
   gsap.from('.untung > div', { y: 26, autoAlpha: 0, stagger: 0.1, duration: 0.6, scrollTrigger: { trigger: '.hasil', start: 'top 80%' } });
