@@ -6,3 +6,13 @@ Halaman statis: buka `index.html`, tidak perlu proses build.
 - **Persentase profit simulasi:** ubah `PROFIT` di `script.js`.
 - **Harga dan isi paket:** ada di `index.html`. Kalau harga berubah, ubah juga `data-modal` di bagian simulasi.
 - Rancangan PDF ada di folder `rancangan/`.
+
+## Animasi
+
+Semua ada di `animasi.js`, library-nya disimpan di `vendor/`:
+
+- **GSAP 3.15.1 + ScrollTrigger:** animasi pembuka dan efek saat halaman digulir.
+- **Motion 15.0.3:** kartu masuk dan efek hover.
+- **Lenis 1.3.32:** smooth scroll.
+
+Animasi mati otomatis untuk pengunjung yang menyalakan "kurangi gerakan" di perangkatnya.

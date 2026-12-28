@@ -65,7 +65,7 @@ em{display:table;font-style:normal;font-weight:700;background:var(--kuning);colo
 #simulasi{padding-block:52px}.bar h3{font-size:17px}.bar p{font-size:25px}dl{padding-inline:20px}
 #kontak>div{width:auto;padding:0}#kontak .btn{padding-inline:10px;font-size:17px;white-space:nowrap}#kontak h2{font-size:38px}#kontak>img{position:static;width:190px;margin:30px auto -30px}footer{flex-direction:column;text-align:center;gap:6px}}
 
-.btn{transition:transform .15s,box-shadow .15s}.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #0d0a33}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #0d0a33}nav div a:hover,footer a:hover{color:var(--kuning)}
+nav div a:hover,footer a:hover{color:var(--kuning)}
 :focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:12px}#simulasi :focus-visible{outline-color:var(--navy)}
 @media(min-width:801px) and (max-width:1180px){h1{font-size:80px}h1 span{font-size:44px}h2{font-size:36px}nav div{gap:20px}.kartu{gap:16px}article{padding-inline:16px;border-radius:32px}article li{font-size:15px}h3{font-size:22px}.foto{height:200px}.dua img:first-child{height:170px}.dua img:last-child{height:200px}#banding,#simulasi{gap:32px}.tabel{padding:10px 14px}table{font-size:14px}.untung b{font-size:24px}#kontak h2{font-size:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
@@ -74,3 +74,12 @@ em{display:table;font-style:normal;font-weight:700;background:var(--kuning);colo
 .pill,.mulai .btn{white-space:nowrap}
 @media(min-width:801px) and (max-width:1180px){.pill{font-size:19px;padding:4px 18px}.pill.big{font-size:34px;padding:6px 30px}article .btn{padding-inline:8px;font-size:15px}}
 @media(max-width:1020px){#faq{grid-template-columns:minmax(0,1fr);gap:20px}footer{flex-wrap:wrap}}
+
+/* animasi */
+.tunggu #hero>*{visibility:hidden}
+html.lenis{scroll-behavior:auto;height:auto}html.lenis body{height:auto}.lenis.lenis-stopped{overflow:clip}
+.langkah li::after{transform:scaleY(var(--garis,1));transform-origin:top}
+.bar p{transition:width .35s ease-out}
+.btn{will-change:transform}article{transition:border-color .25s}
+@media(hover:hover){article:hover{border-color:var(--kuning)}}
+@media(prefers-reduced-motion:reduce){.bar p,article{transition:none}}
