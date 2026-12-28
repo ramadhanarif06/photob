@@ -17,3 +17,7 @@ Semua ada di `animasi.js`, library-nya disimpan di `vendor/`:
 - **Lenis 1.3.32:** smooth scroll.
 
 Animasi mati otomatis untuk pengunjung yang menyalakan "kurangi gerakan" di perangkatnya.
+
+## Setelah mengubah file
+
+Kalau `style.css`, `script.js`, atau `animasi.js` diubah, ganti juga angka `?v=...` di `index.html`. Tanpa itu, browser pengunjung bisa memakai file lama dan tampilannya berantakan.
