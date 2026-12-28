@@ -29,7 +29,7 @@
   gsap.to('.grup', { yPercent: 9, ease: 'none', scrollTrigger: hero });
 
   // Judul tiap bagian
-  for (const j of semua('#paket h2, #banding h2, #simulasi h2, #kontak h2')) {
+  for (const j of semua('#paket h2, #video h2, #banding h2, #simulasi h2, #kontak h2')) {
     gsap.from(j, { y: 50, autoAlpha: 0, duration: 0.8, ease: 'back.out(1.6)', scrollTrigger: { trigger: j, start: 'top 88%' } });
   }
 
@@ -72,6 +72,7 @@
     isi.forEach((li) => { li.style.opacity = 0; });
     inView(k.querySelector('ol'), () => { animate(isi, { opacity: [0, 1], x: [-14, 0] }, { duration: 0.3, delay: stagger(0.04, { startDelay: lebar ? 0.25 + i * 0.12 : 0 }) }); }, { amount: 0.1 });
   });
+  semua('.deret figure').forEach((k, i) => masuk(k, { y: [90, 0], rotate: [lebar ? (i - 1) * 6 : 0, 0] }, lebar ? i * 0.12 : 0));
   masuk(document.querySelector('.tabel'), { y: [70, 0] });
   semua('#faq .kaca').forEach((k, i) => masuk(k, { y: [70, 0] }, lebar ? i * 0.12 : 0));
 
@@ -92,6 +93,13 @@
         animate(k, { y: 0, scale: 1, rotateX: 0, rotateY: 0 }, pegas);
         animate(foto, { scale: 1, y: 0 }, pegas);
       };
+    });
+  });
+  semua('.putar').forEach((v) => {
+    const tombol = v.querySelector('svg'), unit = v.querySelector('img');
+    hover(v, () => {
+      animate(v, { y: -10 }, pegas); animate(tombol, { scale: 1.18 }, pegas); animate(unit, { scale: 1.07 }, pegas);
+      return () => { animate(v, { y: 0 }, pegas); animate([tombol, unit], { scale: 1 }, pegas); };
     });
   });
   semua('.btn').forEach((b) => {

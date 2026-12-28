@@ -38,6 +38,25 @@ $('harga').addEventListener('input', hitung);
 $('sesi').addEventListener('input', hitung);
 hitung();
 
+// Video TikTok: pemutar baru dimuat saat sampul diklik, satu video dalam satu waktu.
+// data-video = nomor ID di alamat tiktok.com/@akun/video/<ID>. Kalau kosong, klik membuka TikTok.
+let aktif = null;
+for (const a of document.querySelectorAll('.putar')) {
+  a.addEventListener('click', (e) => {
+    if (!a.dataset.video) return;
+    e.preventDefault();
+    if (aktif) { aktif.bingkai.remove(); aktif.sampul.hidden = false; }
+    const f = document.createElement('iframe');
+    f.src = `https://www.tiktok.com/player/v1/${a.dataset.video}?autoplay=1&rel=0`;
+    f.title = a.getAttribute('aria-label');
+    f.allow = 'autoplay; fullscreen; encrypted-media';
+    f.allowFullscreen = true;
+    a.hidden = true;
+    a.after(f);
+    aktif = { bingkai: f, sampul: a };
+  });
+}
+
 // Efek kaca cair: pembiasan hanya didukung browser Chromium
 if (navigator.userAgentData && matchMedia('(min-width: 801px)').matches) {
   document.documentElement.classList.add('bias');

@@ -84,3 +84,15 @@ html.lenis{scroll-behavior:auto;height:auto}html.lenis body{height:auto}.lenis.l
 @media(hover:hover){article:hover{border-color:var(--kuning)}}
 @media(prefers-reduced-motion:reduce){.bar p,article{transition:none}}
 @media(max-width:480px){.untung{gap:16px 12px;grid-template-columns:1fr auto}.untung b{font-size:21px}.untung span{font-size:14px;white-space:nowrap}}
+
+/* video TikTok */
+#video{background-image:url(img/bg1.jpg);text-align:center}#video>p{font-size:19px;margin-top:10px}
+.deret{display:grid;grid-template-columns:repeat(3,minmax(0,300px));justify-content:center;gap:36px;margin-top:36px}
+figure{margin:0}.putar[hidden]{display:none}.putar,.deret iframe{display:block;width:100%;aspect-ratio:9/16;border:3px solid #d5e4ffd0;border-radius:32px;overflow:hidden;background:#000}
+.putar{position:relative;background:radial-gradient(circle at 50% 42%,#ffffff3d,transparent 62%),linear-gradient(170deg,#2a1d78,#7a2470 62%,#e6388a);cursor:pointer}
+.putar img{position:absolute;left:8%;top:11%;width:84%;height:52%;object-fit:contain;filter:drop-shadow(0 12px 12px #0009)}
+.putar strong{position:absolute;inset:auto 0 0;padding:70px 20px 24px;font-size:21px;line-height:1.25;font-weight:800;text-wrap:balance;background:linear-gradient(transparent,#0d0a33e6 55%)}
+.putar svg{position:absolute;left:50%;top:50%;width:84px;margin:-42px 0 0 -42px;filter:drop-shadow(0 5px 0 #0d0a33)}.putar circle{fill:var(--kuning)}.putar path{fill:var(--navy)}
+figcaption{margin-top:12px;font-weight:600;font-size:15px}figcaption a{display:inline-block;padding:8px 14px;text-decoration:underline;text-underline-offset:4px}figcaption a:hover{color:var(--kuning)}
+@media(min-width:801px) and (max-width:1180px){.deret{gap:18px}.putar strong{font-size:17px;padding-inline:12px}nav div{gap:14px;font-size:15px}nav.kaca{padding-left:20px}}
+@media(max-width:800px){.deret{grid-template-columns:repeat(3,min(72vw,290px));justify-content:start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(6vw,20px));padding:6px max(6vw,20px) 4px;scroll-padding-inline:max(6vw,20px);scrollbar-width:none}.deret::-webkit-scrollbar{display:none}.deret figure{scroll-snap-align:center}#video>p{font-size:16px}}
