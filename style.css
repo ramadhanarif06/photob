@@ -96,3 +96,10 @@ figcaption strong{display:block;font-size:20px;line-height:1.3;font-weight:800;t
 figcaption{margin-top:16px;font-weight:600;font-size:15px}figcaption a{display:inline-block;padding:10px 14px;text-decoration:underline;text-underline-offset:4px}figcaption a:hover{color:var(--kuning)}
 @media(min-width:801px) and (max-width:1180px){.deret{gap:18px}figcaption strong{font-size:17px}nav div{gap:14px;font-size:15px}nav.kaca{padding-left:20px}}
 @media(max-width:800px){.deret{grid-template-columns:repeat(3,min(72vw,290px));justify-content:start;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*max(6vw,20px));padding:6px max(6vw,20px) 4px;scroll-padding-inline:max(6vw,20px);scrollbar-width:none}.deret::-webkit-scrollbar{display:none}.deret figure{scroll-snap-align:center}#video>p{font-size:16px}}
+
+/* tombol WhatsApp melayang */
+.wa-apung{display:none}
+@media(max-width:1020px){.wa-apung{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;display:flex;align-items:center;gap:9px;min-height:54px;padding:0 20px 0 16px;border-radius:99px;background:#25d366;color:var(--navy);font-weight:800;font-size:17px;border:3px solid var(--navy);box-shadow:0 5px 14px #0008;visibility:hidden;opacity:0;transform:translateY(24px) scale(.9);transition:transform .3s cubic-bezier(.3,1.5,.5,1),opacity .2s,visibility 0s .3s}
+.wa-apung svg{width:27px;fill:currentColor}.wa-apung.muncul{visibility:visible;opacity:1;transform:none;transition-delay:0s}.wa-apung:active{transform:scale(.94)}}
+@media(prefers-reduced-motion:reduce){.wa-apung,.wa-apung.muncul{transition:none}}
+dd a{text-decoration:underline;text-underline-offset:4px;font-weight:600}dd a:hover{color:var(--kuning)}

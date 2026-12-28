@@ -7,9 +7,18 @@ const PROFIT = 0.65; // profit bersih dari harga jual
 if (NOMOR_WA) {
   for (const a of document.querySelectorAll('[data-chat]')) {
     a.href = `https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(a.dataset.chat)}`;
-    a.textContent = a.dataset.wa;
+    if (a.dataset.wa) a.textContent = a.dataset.wa;
   }
 }
+
+// Tombol WhatsApp melayang (HP dan tablet): muncul setelah hero lewat, sembunyi di bagian penutup
+const apung = document.querySelector('.wa-apung');
+const terlihat = new Set();
+const amati = new IntersectionObserver((daftar) => {
+  for (const d of daftar) terlihat[d.isIntersecting ? 'add' : 'delete'](d.target.id);
+  apung.classList.toggle('muncul', !terlihat.size);
+}, { rootMargin: '-10% 0px' });
+for (const id of ['hero', 'kontak']) amati.observe(document.getElementById(id));
 
 // Simulasi balik modal
 const $ = (id) => document.getElementById(id);

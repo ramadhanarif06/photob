@@ -20,4 +20,17 @@ Animasi mati otomatis untuk pengunjung yang menyalakan "kurangi gerakan" di pera
 
 ## Setelah mengubah file
 
-Kalau `style.css`, `script.js`, atau `animasi.js` diubah, ganti juga angka `?v=...` di `index.html`. Tanpa itu, browser pengunjung bisa memakai file lama dan tampilannya berantakan.
+Kalau `style.css`, `script.js`, `lacak.js`, atau `animasi.js` diubah, ganti juga angka `?v=...` di `index.html`. Tanpa itu, browser pengunjung bisa memakai file lama dan tampilannya berantakan.
+
+## Penghitung pengunjung dan klik WhatsApp
+
+Isi ID di baris atas `lacak.js`. Selama kosong, tidak ada data yang dikirim ke mana pun.
+
+- `GA4`: Google Analytics, bentuknya `G-XXXXXXXXXX`.
+- `META_PIXEL` dan `TIKTOK_PIXEL`: hanya kalau memasang iklan.
+
+Klik WhatsApp tercatat sebagai `wa_ipad`, `wa_newspaper`, `wa_photobox`, atau `wa_umum`.
+
+## Kalau alamat web berubah
+
+Ganti `https://ramadhanarif06.github.io/photob/` di bagian atas `index.html` (`og:url` dan `og:image`), supaya gambar pratinjau link tetap muncul.
