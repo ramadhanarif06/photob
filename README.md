@@ -2,7 +2,7 @@
 
 Halaman statis: buka `index.html`, tidak perlu proses build.
 
-- **Nomor WhatsApp:** isi `NOMOR_WA` di baris atas `script.js` (contoh `'6281234567890'`). Selama kosong, tombol chat menuju Instagram.
+- **Nomor WhatsApp:** ubah `NOMOR_WA` di baris atas `script.js` (format `62...`), lalu ganti juga nomornya di `index.html` (tautan `wa.me` dan footer).
 - **Persentase profit simulasi:** ubah `PROFIT` di `script.js`.
 - **Harga dan isi paket:** ada di `index.html`. Kalau harga berubah, ubah juga `data-modal` di bagian simulasi.
 - Rancangan PDF ada di folder `rancangan/`.
