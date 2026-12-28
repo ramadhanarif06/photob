@@ -83,4 +83,4 @@ html.lenis{scroll-behavior:auto;height:auto}html.lenis body{height:auto}.lenis.l
 .btn{will-change:transform}article{transition:border-color .25s}
 @media(hover:hover){article:hover{border-color:var(--kuning)}}
 @media(prefers-reduced-motion:reduce){.bar p,article{transition:none}}
-@media(max-width:480px){.untung{gap:16px 12px}.untung b{font-size:21px}.untung span{font-size:14px;white-space:nowrap}}
+@media(max-width:480px){.untung{gap:16px 12px;grid-template-columns:1fr auto}.untung b{font-size:21px}.untung span{font-size:14px;white-space:nowrap}}
