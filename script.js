@@ -24,6 +24,7 @@ function hitung() {
   $('oHarga').textContent = $('jual').textContent = `Rp${angka(harga)}`;
   $('oSesi').textContent = `${sesi} sesi`;
   $('profit').textContent = `Rp${angka(profit)}`;
+  $('omset').textContent = `Rp${angka(harga * sesi)}`;
   $('harian').textContent = `Rp${angka(profit * sesi)}`;
   const terbesar = Math.max(...paket.map((p) => +p.dataset.modal));
   for (const p of paket) {

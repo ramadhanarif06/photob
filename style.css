@@ -57,7 +57,7 @@ footer{position:relative;background:var(--navy);margin:0 calc(-1*max(6vw,20px));
 nav.kaca{border-radius:99px;padding:10px 14px 10px 30px;margin-bottom:26px;z-index:2}nav.kaca>img{width:104px}
 #faq .kaca{padding:40px 38px}#faq dl{border:0;background:none;padding:0;margin-top:14px}#faq .langkah li:last-child{padding-bottom:0}
 em{display:table;font-style:normal;font-weight:700;background:var(--kuning);color:var(--navy);border-radius:99px;padding:3px 16px;margin-top:8px}
-.untung{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:20px;padding-bottom:24px;margin-bottom:26px;border-bottom:3px solid var(--navy)}.untung span{display:block;font-weight:500;font-size:16px}.untung b{font-size:32px;font-weight:800;line-height:1.2}.untung div:nth-child(2) b{color:#b0205f}.hasil small{margin-top:22px}.bar h3{gap:12px}.bar span{white-space:nowrap}
+.untung{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px;padding-bottom:24px;margin-bottom:26px;border-bottom:3px solid var(--navy)}.untung span{display:block;font-weight:500;font-size:16px}.untung b{font-size:32px;font-weight:800;line-height:1.2}.untung div:nth-child(3) b{color:#b0205f}.hasil small{margin-top:22px}.bar h3{gap:12px}.bar span{white-space:nowrap}
 @media(max-width:800px){nav.kaca{padding:8px 10px 8px 18px}nav.kaca>img{width:82px}nav .btn{padding:10px 18px;font-size:15px}#faq .kaca{padding:28px 20px;border-radius:32px}.untung{grid-template-columns:1fr 1fr}.untung b{font-size:25px}section{padding-block:48px}body{font-size:16px}h2{font-size:31px}nav div{display:none}nav>img{width:104px}h1{font-size:43px;margin-top:22px}h1 span{font-size:27px}.lead{font-size:17px}.grup{width:auto;margin:26px -8px -14px;max-width:none;width:calc(100% + 16px)}
 .mulai{flex-direction:column;gap:18px}.pill.big{font-size:28px;padding:5px 22px;white-space:nowrap}.btn.xl{font-size:18px;padding:15px 26px;width:100%}
 .kartu,#banding,#simulasi,#faq{grid-template-columns:minmax(0,1fr)}#banding,#simulasi{gap:36px}#faq{gap:20px}article{padding-inline:18px;border-radius:34px}.foto{height:230px}.dua img:first-child{height:200px}.dua img:last-child{height:230px}
@@ -83,3 +83,4 @@ html.lenis{scroll-behavior:auto;height:auto}html.lenis body{height:auto}.lenis.l
 .btn{will-change:transform}article{transition:border-color .25s}
 @media(hover:hover){article:hover{border-color:var(--kuning)}}
 @media(prefers-reduced-motion:reduce){.bar p,article{transition:none}}
+@media(max-width:480px){.untung{gap:16px 12px}.untung b{font-size:21px}.untung span{font-size:14px;white-space:nowrap}}
