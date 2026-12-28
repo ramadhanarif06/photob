@@ -1,7 +1,7 @@
 // ===== PENGATURAN =====
 // Isi nomor WhatsApp dengan awalan 62, tanpa spasi atau tanda +. Contoh: '6281234567890'
 // Selama kosong, semua tombol chat menuju Instagram.
-const NOMOR_WA = '';
+const NOMOR_WA = '6285747123036';
 const PROFIT = 0.65; // profit bersih dari harga jual
 
 if (NOMOR_WA) {
